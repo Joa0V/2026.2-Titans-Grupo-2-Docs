@@ -29,3 +29,39 @@ Validar o módulo de logs e a organização modular do código em ambiente nativ
 Os testes foram realizados exclusivamente no ambiente nativo do computador. Não representam validação do hardware ou do sistema embarcado.
 
 **Issue relacionada:** #23 — F04.
+
+
+## Verificação inicial da ESP32 — F02
+
+**Data:** 03/12/2026
+
+### Equipamento identificado
+
+- Placa: ESP32-WROVER-DEV.
+- Sensor reportado: OV2640.
+- Interface USB-Serial: CH340.
+- Porta serial utilizada: COM3.
+
+### Resultados
+
+| Verificação | Resultado |
+| --- | --- |
+| Reconhecimento USB | Aprovado |
+| Reconhecimento pelo PlatformIO | Aprovado |
+| Comunicação serial | Aprovado |
+| Inicialização do microcontrolador | Aprovado |
+| Execução do firmware preexistente | Confirmada |
+| Funcionamento efetivo da câmera | Não avaliado |
+| Execução do firmware desenvolvido pelo grupo | Não avaliada |
+
+### Observações
+
+A placa foi recebida com um firmware de bancada
+preexistente, cuja origem não foi confirmada.
+
+Nenhuma alteração foi realizada na memória flash.
+
+Os resultados correspondem exclusivamente às
+verificações iniciais da placa isolada.
+
+Issue relacionada: #9 — F02.
