@@ -7,7 +7,7 @@ Distribuição sugerida para dez integrantes; não representa decisão já tomad
 | Gestão e documentação | 2 | A confirmar | A confirmar |
 | Estrutura | 2 | A confirmar | A confirmar |
 | Eletrônica | 2 | A confirmar | A confirmar |
-| Firmware | 2 | Integrante que informou estar com a ESP32-CAM; confirmar usuário GitHub | A confirmar |
+| Firmware | 2 | João Vitor Justo Gonçalves | A confirmar |
 | Interface e software | 2 | A confirmar | A confirmar |
 
 Integração e testes: responsabilidade compartilhada, sob orientação da comissão/mentores. Cada issue deve ter um responsável principal, apoio quando necessário e uma evidência de conclusão.
