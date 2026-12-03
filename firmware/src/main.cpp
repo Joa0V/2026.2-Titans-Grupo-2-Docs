@@ -1,9 +1,12 @@
-#include <iostream>
+#include "logger.h"
 
 int main() {
-    std::cout << "[INFO] Balloone - Grupo 2\n";
-    std::cout << "[INFO] Ambiente de diagnostico local\n";
-    std::cout << "[OK] Inicializacao concluida\n";
+    Logger::info("Balloone - Grupo 2");
+    Logger::info("Ambiente de teste local");
+
+    Logger::success("Teste de informacao");
+    Logger::warning("Aviso simulado");
+    Logger::error("Erro simulado para teste de logs");
 
     return 0;
 }
