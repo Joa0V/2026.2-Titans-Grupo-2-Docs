@@ -4,9 +4,9 @@ Atividades propostas para confirmação pelo Grupo 2. Os IDs são estáveis e in
 
 | ID | Área | Prioridade | Prazo | Entrega | Dependências |
 | --- | --- | --- | --- | --- | --- |
-| G01 | GESTÃO | P0 | 03/12 | Confirmar responsáveis e disponibilidade | — |
+| G01 | GESTÃO | P0 | 04/12 | Confirmar responsáveis e disponibilidade | — |
 | G02 | GESTÃO | P0 | 04/12 | Levantar inventário e pendências | G01 |
-| D01 | DOCUMENTAÇÃO | P0 | 04/12 | Consolidar matriz de requisitos | G01 |
+| D01 | DOCUMENTAÇÃO | P0 | 05/12 | Consolidar matriz de requisitos | G01 |
 | M01 | ESTRUTURA | P0 | 06/12 | Documentar projeto mecânico e conformidade | G02, D01 |
 | E01 | ELETRÔNICA | P0 | 06/12 | Documentar eletrônica e revisão supervisionada | G02, D01 |
 | F01 | FIRMWARE | P0 | 05/12 | Organizar repositório e documentação do firmware | G01 |
