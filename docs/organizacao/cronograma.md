@@ -4,7 +4,7 @@ Planejamento interno proposto em 03/12/2026. Prazos internos sujeitos a confirma
 
 | Data | Marco interno | Atividades |
 | --- | --- | --- |
-| 03/12 | Alinhamento e responsabilidades | G01 |
+| 04/12 | Alinhamento e responsabilidades | G01 |
 | 04/12 | Inventário e requisitos | G02, D01 |
 | 05/12 | Organização de firmware e arquitetura | F01, S01 |
 | 06/12 | Revisão documental das áreas físicas | M01, E01 |
