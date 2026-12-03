@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1125" role="img" aria-labelledby="title desc"><title id="title">EAP — Projeto Trainee Titans</title><desc id="desc">Organização, Balloone com quatro subáreas e Relatório e Documentação, com 38 pacotes terminais.</desc><rect width="1680" height="1125" rx="20" fill="#f5f7fa"/>
+<rect x="660.0" y="24" width="360" height="60" rx="9" fill="#22394b" stroke="none"/>
+<text x="840.0" y="54.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Projeto Trainee Titans</text>
+<path d="M840.0 84 H840.0 V106" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 106 H155.0 V126" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 84 H840.0 V106" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 106 H840.0 V126" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 84 H840.0 V106" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 106 H1525.0 V126" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="28" y="126" width="254" height="64" rx="9" fill="#385b77" stroke="none"/>
+<text x="155.0" y="158.0" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">1 — Organização</text>
+<rect x="302" y="126" width="1076" height="64" rx="9" fill="#304e40" stroke="none"/>
+<text x="840.0" y="158.0" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">2 — Balloone</text>
+<rect x="1398" y="126" width="254" height="64" rx="9" fill="#6a507a" stroke="none"/>
+<text x="1525.0" y="148.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">3 — Relatório e</text>
+<text x="1525.0" y="168.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">Documentação</text>
+<path d="M840.0 190 H840.0 V209" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 209 H429.0 V229" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="302" y="229" width="254" height="62" rx="9" fill="#476c58" stroke="none"/>
+<text x="429.0" y="260.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">2.1 — Estrutura</text>
+<path d="M840.0 190 H840.0 V209" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 209 H703.0 V229" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="576" y="229" width="254" height="62" rx="9" fill="#476c58" stroke="none"/>
+<text x="703.0" y="260.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">2.2 — Eletrônica</text>
+<path d="M840.0 190 H840.0 V209" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 209 H977.0 V229" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="850" y="229" width="254" height="62" rx="9" fill="#476c58" stroke="none"/>
+<text x="977.0" y="260.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">2.3 — Software</text>
+<path d="M840.0 190 H840.0 V209" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M840.0 209 H1251.0 V229" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1124" y="229" width="254" height="62" rx="9" fill="#476c58" stroke="none"/>
+<text x="1251.0" y="260.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">2.4 — Integração</text>
+<path d="M155.0 190 H40 V672" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M40 248 H54 V248" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="220" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="238.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.1 — Mapeamento de</text>
+<text x="168.0" y="258.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">disponibilidade</text>
+<path d="M40 318 H54 V318" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="290" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="308.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.2 — Mapeamento de</text>
+<text x="168.0" y="328.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Habilidades</text>
+<path d="M40 388 H54 V388" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="360" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="378.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.3 — Divisão de</text>
+<text x="168.0" y="398.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Responsabilidades</text>
+<path d="M40 458 H54 V458" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="430" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="448.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.4 — Estrutura Analítica</text>
+<text x="168.0" y="468.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">do Projeto</text>
+<path d="M40 528 H54 V528" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="500" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="528.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.5 — Cronograma</text>
+<path d="M40 598 H54 V598" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="570" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="598.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.6 — Mapeamento de Riscos</text>
+<path d="M40 668 H54 V668" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="54" y="640" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="168.0" y="668.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">1.7 — Repositórios</text>
+<path d="M429.0 291 H314 V702" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M314 348 H328 V348" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="320" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="348.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.1 — Projeto Conceitual</text>
+<path d="M314 418 H328 V418" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="390" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="418.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.2 — Modelagem</text>
+<path d="M314 488 H328 V488" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="460" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="478.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.3 — Seleção de</text>
+<text x="442.0" y="498.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Materiais</text>
+<path d="M314 558 H328 V558" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="530" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="558.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.4 — Fabricação</text>
+<path d="M314 628 H328 V628" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="600" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="628.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.5 — Montagem</text>
+<path d="M314 698 H328 V698" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="328" y="670" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="442.0" y="688.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.1.6 — Testes de</text>
+<text x="442.0" y="708.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Estrutura</text>
+<path d="M703.0 291 H588 V632" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M588 348 H602 V348" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="602" y="320" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="716.0" y="338.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.2.1 — Dimensionamento</text>
+<text x="716.0" y="358.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Energético</text>
+<path d="M588 418 H602 V418" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="602" y="390" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="716.0" y="408.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.2.2 — Seleção dos</text>
+<text x="716.0" y="428.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Componentes</text>
+<path d="M588 488 H602 V488" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="602" y="460" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="716.0" y="488.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.2.3 — Esquemáticos</text>
+<path d="M588 558 H602 V558" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="602" y="530" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="716.0" y="558.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.2.4 — Montagem</text>
+<path d="M588 628 H602 V628" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="602" y="600" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="716.0" y="618.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.2.5 — Testes Energéticos</text>
+<text x="716.0" y="638.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">e de Eletrônica</text>
+<path d="M977.0 291 H862 V632" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M862 348 H876 V348" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="876" y="320" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="990.0" y="338.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.3.1 — Definição de</text>
+<text x="990.0" y="358.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Arquitetura</text>
+<path d="M862 418 H876 V418" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="876" y="390" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="990.0" y="418.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.3.2 — Movimentação</text>
+<path d="M862 488 H876 V488" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="876" y="460" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="990.0" y="478.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.3.3 — Transmissão de</text>
+<text x="990.0" y="498.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Vídeo</text>
+<path d="M862 558 H876 V558" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="876" y="530" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="990.0" y="558.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.3.4 — Controle</text>
+<path d="M862 628 H876 V628" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="876" y="600" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="990.0" y="628.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.3.5 — Testes de Software</text>
+<path d="M1251.0 291 H1136 V492" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M1136 348 H1150 V348" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1150" y="320" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1264.0" y="338.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.4.1 — Hardware +</text>
+<text x="1264.0" y="358.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Estrutura</text>
+<path d="M1136 418 H1150 V418" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1150" y="390" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1264.0" y="408.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.4.2 — Hardware +</text>
+<text x="1264.0" y="428.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Software</text>
+<path d="M1136 488 H1150 V488" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1150" y="460" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1264.0" y="478.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">2.4.3 — Testes de</text>
+<text x="1264.0" y="498.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Integração</text>
+<path d="M1525.0 190 H1410 V1022" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<path d="M1410 248 H1424 V248" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="220" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="248.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.1 — Descrição do Projeto</text>
+<path d="M1410 318 H1424 V318" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="290" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="308.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.2 — Arquitetura do</text>
+<text x="1538.0" y="328.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Sistema</text>
+<path d="M1410 388 H1424 V388" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="360" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="378.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.3 — Alternativas e</text>
+<text x="1538.0" y="398.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Decisões</text>
+<path d="M1410 458 H1424 V458" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="430" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="458.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.4 — Imagens CAD</text>
+<path d="M1410 528 H1424 V528" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="500" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="518.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.5 — Esquemáticos</text>
+<text x="1538.0" y="538.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Eletrônicos</text>
+<path d="M1410 598 H1424 V598" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="570" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="588.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.6 — Descrição da</text>
+<text x="1538.0" y="608.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Interface</text>
+<path d="M1410 668 H1424 V668" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="640" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="658.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.7 — Protocolos</text>
+<text x="1538.0" y="678.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">Utilizados</text>
+<path d="M1410 738 H1424 V738" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="710" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="738.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.8 — Testes</text>
+<path d="M1410 808 H1424 V808" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="780" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="808.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.9 — Dificuldades</text>
+<path d="M1410 878 H1424 V878" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="850" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="878.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.10 — Limitações</text>
+<path d="M1410 948 H1424 V948" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="920" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="948.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.11 — Resultados Obtidos</text>
+<path d="M1410 1018 H1424 V1018" fill="none" stroke="#91a0ad" stroke-width="2" stroke-linecap="round"/>
+<rect x="1424" y="990" width="228" height="56" rx="9" fill="#ffffff" stroke="#c9d3dd"/>
+<text x="1538.0" y="1018.0" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#213241" text-anchor="middle" dominant-baseline="middle">3.12 — Melhorias futuras</text>
+<text x="28" y="1105" font-family="Arial, sans-serif" font-size="15" fill="#586776">Hierarquia do Draw.io original · numeração adicionada para rastreabilidade · Grupo 2</text></svg>

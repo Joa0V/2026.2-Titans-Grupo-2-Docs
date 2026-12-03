@@ -10,6 +10,8 @@ nav:
   - Início: index.md
   - Organização e Projeto:
       - Estrutura Analítica do Projeto: organizacao/eap.md
+      - Dicionário da EAP: organizacao/dicionario-eap.md
+      - Rastreabilidade: organizacao/rastreabilidade.md
       - Responsabilidades: organizacao/responsabilidades.md
       - Requisitos: organizacao/requisitos.md
       - Cronograma: organizacao/cronograma.md

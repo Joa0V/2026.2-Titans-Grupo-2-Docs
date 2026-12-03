@@ -44,3 +44,8 @@ As atividades anteriores permanecem válidas. As tarefas abaixo detalham entreg�
 As referências são vínculos de acompanhamento, não sub-issues nativas. Consulte as issues para critérios e evidências.
 
 <!-- titans-complemento-v2:fim -->
+
+<!-- titans-eap-revisao-v3:backlog -->
+## Revisão da EAP original
+
+A [EAP do grupo](eap.md), o [dicionário](dicionario-eap.md) e a [matriz de rastreabilidade](rastreabilidade.md) passam a ser a referência de escopo. Os prazos anteriores permanecem propostos. As issues #3, #4, #8, #17, #26 e #14 recebem complementos de acompanhamento. O quadro de cobertura não é um indicador de execução. As pendências técnicas permanecem visíveis, para parecer da comissão; não considerar protótipos isolados como produto final.
