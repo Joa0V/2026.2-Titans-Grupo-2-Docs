@@ -29,3 +29,28 @@ Validar o módulo de logs e a organização modular do código em ambiente nativ
 Os testes foram realizados exclusivamente no ambiente nativo do computador. Não representam validação do hardware ou do sistema embarcado.
 
 **Issue relacionada:** #23 — F04.
+
+## Validação da interface demonstrativa
+
+### Verificações automatizadas
+
+| Verificação | Resultado |
+| --- | --- |
+| Build TypeScript e Vite | Aprovado |
+| Lint | Aprovado |
+
+### Funcionalidades implementadas
+
+- Apresentação dos indicadores demonstrativos.
+- Filtragem dos registros por nível.
+- Limpeza e restauração dos eventos.
+- Exportação dos registros em formato TXT.
+- Componentização da interface.
+- Layout responsivo.
+
+### Limitações
+
+A aplicação utiliza dados locais demonstrativos,
+sem comunicação com o equipamento físico.
+
+Issues relacionadas: #10, #24 e #25.
